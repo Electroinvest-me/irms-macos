@@ -2,13 +2,13 @@
 
 **Besplatna aplikacija otvorenog koda za elektronsko potpisivanje na IRMS portalu Poreske uprave Crne Gore, uz elektronsku ličnu kartu i SCinterface middleware.** Radi kao mala aplikacija u gornjoj macOS traci i povezuje pretraživač sa sertifikatom na kartici ili u Keychain-u.
 
-[Preuzmi IRMS Mac za Apple Silicon](https://github.com/Electroinvest-me/irms-macos/releases/latest) · [Instalacija SCinterface-a](docs/SCINTERFACE.md) · [Rješavanje grešaka](docs/TROUBLESHOOTING.md) · [English](README.en.md)
+[Preuzmi IRMS Mac za Apple Silicon](https://github.com/Electroinvest-me/irms-macos/releases/latest) · [Sajt aplikacije](https://irms.electroinvest.me/) · [Instalacija SCinterface-a](docs/SCINTERFACE.md) · [Rješavanje grešaka](docs/TROUBLESHOOTING.md) · [English](README.en.md)
 
 [![Release](https://img.shields.io/github/v/release/Electroinvest-me/irms-macos)](https://github.com/Electroinvest-me/irms-macos/releases)
 [![Tests](https://github.com/Electroinvest-me/irms-macos/actions/workflows/ci.yml/badge.svg)](https://github.com/Electroinvest-me/irms-macos/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
-**Nezavisni projekat organizacije Electroinvest. Nije službena aplikacija Poreske uprave, MUP-a ili proizvođača SCinterface-a.** Početna javna verzija je community preview. Uspješno potpisivanje i završetak IRMS postupka potvrđeni su s aktiviranom MUP elektronskom ličnom kartom na Apple Silicon Mac-u. To ne potvrđuje svaki tip sertifikata, čitača ili IRMS obrasca.
+**Aplikaciju je razvila i objavila kompanija [Electroinvest](https://electroinvest.me/) iz Crne Gore. Nezavisni projekat otvorenog koda. Nije službena aplikacija Poreske uprave, MUP-a ili proizvođača SCinterface-a.** Početna javna verzija je community preview. Uspješno potpisivanje i završetak IRMS postupka potvrđeni su s aktiviranom MUP elektronskom ličnom kartom na Apple Silicon Mac-u. To ne potvrđuje svaki tip sertifikata, čitača ili IRMS obrasca.
 
 ## Preuzimanje i instalacija
 
@@ -77,3 +77,7 @@ Rezultat je `dist/IRMS Mac.app`. Testovi koriste generisane ključeve i lokalne 
 - [MUP: upotreba elektronske lične karte](https://wapi.gov.me/download/e1d6da83-f1bf-4c7a-bed2-0e9aa567cc04?version=1.0)
 
 Kod je dostupan pod [MIT licencom](LICENSE). SCinterface se preuzima od MUP-a i nije uključen u naš paket; za njega važe uslovi proizvođača. Ostale komponente zadržavaju svoje licence.
+
+## Razvoj i brend
+
+IRMS Mac je projekat kompanije **[Electroinvest](https://electroinvest.me/)**. Prezentacija i uputstva: **[irms.electroinvest.me](https://irms.electroinvest.me/)**. Ostali javni projekti nalaze se na [GitHub profilu Electroinvest-a](https://github.com/Electroinvest-me). Naziv i logo Electroinvest-a identifikuju autora projekta; MIT licenca za kod ne podrazumijeva pravo predstavljanja drugih izdanja kao zvaničnih Electroinvest izdanja.

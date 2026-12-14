@@ -2,9 +2,9 @@
 
 IRMS Mac is a free, open-source macOS menu-bar companion for the Montenegro Tax Administration's **IRMS portal**. It supports PDF PAdES and the portal's XML XAdES signing interface, using macOS Keychain identities and electronic ID smart cards through the official **SCinterface CryptoTokenKit middleware**.
 
-[Download for Apple Silicon](https://github.com/Electroinvest-me/irms-macos/releases/latest) · [Project website](https://electroinvest-me.github.io/irms-macos/en/) · [Local-language installation guide](docs/SCINTERFACE.md) · [Crnogorski / srpski](README.md)
+[Download for Apple Silicon](https://github.com/Electroinvest-me/irms-macos/releases/latest) · [Project website](https://irms.electroinvest.me/en/) · [Local-language installation guide](docs/SCINTERFACE.md) · [Crnogorski / srpski](README.md)
 
-This is an **independent Electroinvest community project**, not an official government or cryptovision application. The initial release is a community preview. A MUP electronic ID workflow was successfully completed on an Apple Silicon Mac; other cards, readers, operating-system versions and portal forms may behave differently.
+Developed and published by **[Electroinvest](https://electroinvest.me/)**, a software company from Montenegro. This is an **independent open-source project**, not an official government or cryptovision application. The initial release is a community preview. A MUP electronic ID workflow was successfully completed on an Apple Silicon Mac; other cards, readers, operating-system versions and portal forms may behave differently.
 
 ## Quick start
 

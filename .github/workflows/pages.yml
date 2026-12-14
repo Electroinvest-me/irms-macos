@@ -1,8 +1,8 @@
-name: Project website
+name: Website redirect
 on:
   push:
     branches: [main]
-    paths: ['site/**', '.github/workflows/pages.yml']
+    paths: ['.github/workflows/pages.yml']
   workflow_dispatch:
 permissions:
   contents: read
@@ -20,9 +20,18 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - name: Generate redirect to the Electroinvest website
+        run: |
+          mkdir -p build/pages-redirect/en
+          cat > build/pages-redirect/index.html <<'HTML'
+          <!doctype html><html lang="sr-Latn-ME"><head><meta charset="utf-8"><title>IRMS Mac — Electroinvest</title><link rel="canonical" href="https://irms.electroinvest.me/"><meta http-equiv="refresh" content="0;url=https://irms.electroinvest.me/"></head><body><p>IRMS Mac: <a href="https://irms.electroinvest.me/">irms.electroinvest.me</a></p></body></html>
+          HTML
+          cat > build/pages-redirect/en/index.html <<'HTML'
+          <!doctype html><html lang="en"><head><meta charset="utf-8"><title>IRMS Mac — Electroinvest</title><link rel="canonical" href="https://irms.electroinvest.me/en/"><meta http-equiv="refresh" content="0;url=https://irms.electroinvest.me/en/"></head><body><p>IRMS Mac: <a href="https://irms.electroinvest.me/en/">irms.electroinvest.me/en/</a></p></body></html>
+          HTML
       - uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6.0.0
       - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
         with:
-          path: site
+          path: build/pages-redirect
       - id: deployment
         uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1

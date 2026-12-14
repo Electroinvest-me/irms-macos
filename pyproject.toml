@@ -20,7 +20,7 @@ testpaths = ["tests"]
 pythonpath = ["."]
 
 [project.urls]
-Homepage = "https://electroinvest-me.github.io/irms-macos/"
+Homepage = "https://irms.electroinvest.me/"
 Repository = "https://github.com/Electroinvest-me/irms-macos"
 Documentation = "https://github.com/Electroinvest-me/irms-macos/blob/main/docs/SCINTERFACE.md"
 Issues = "https://github.com/Electroinvest-me/irms-macos/issues"

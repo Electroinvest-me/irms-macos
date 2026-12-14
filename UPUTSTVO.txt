@@ -1,7 +1,7 @@
 IRMS Mac 0.1.0 — nezavisna aplikacija organizacije Electroinvest
 
 Preuzimanje: https://github.com/Electroinvest-me/irms-macos/releases/latest
-Uputstva: https://electroinvest-me.github.io/irms-macos/
+Uputstva: https://irms.electroinvest.me/
 SCinterface: https://github.com/Electroinvest-me/irms-macos/blob/main/docs/SCINTERFACE.md
 
 1. Instalirajte službeni SCinterface middleware za macOS sa MUP stranice:

@@ -20,3 +20,6 @@ Canonical, hreflang, Open Graph i sitemap koriste `irms.electroinvest.me`. Izbje
 Javni repozitorijum ne sadrži Coolify/Namecheap tokene, korisničke sertifikate ili lična dokumenta. Ne dodaj deployment tajne u HTML, Git istoriju, javne workflow datoteke ili prijave problema.
 
 Google i drugi pretraživači sami određuju kada će indeksirati sajt. Metapodaci i sitemap pomažu otkrivanju; ne garantuju poziciju u rezultatima.
+
+Statistika sajta, izbor posjetioca i održavanje Google integracija opisani su u
+[WEBSITE-ANALYTICS.md](WEBSITE-ANALYTICS.md).

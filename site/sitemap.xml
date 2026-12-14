@@ -2,4 +2,5 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url><loc>https://irms.electroinvest.me/</loc><xhtml:link rel="alternate" hreflang="sr-ME" href="https://irms.electroinvest.me/"/><xhtml:link rel="alternate" hreflang="en" href="https://irms.electroinvest.me/en/"/></url>
   <url><loc>https://irms.electroinvest.me/en/</loc><xhtml:link rel="alternate" hreflang="sr-ME" href="https://irms.electroinvest.me/"/><xhtml:link rel="alternate" hreflang="en" href="https://irms.electroinvest.me/en/"/></url>
+  <url><loc>https://irms.electroinvest.me/scinterface-macos/</loc></url>
 </urlset>

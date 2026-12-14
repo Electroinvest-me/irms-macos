@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://electroinvest-me.github.io/irms-macos/sitemap.xml

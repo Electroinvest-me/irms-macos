@@ -1,0 +1,38 @@
+IRMS Mac 0.1.0 — nezavisna aplikacija organizacije Electroinvest
+
+Preuzimanje: https://github.com/Electroinvest-me/irms-macos/releases/latest
+Uputstva: https://electroinvest-me.github.io/irms-macos/
+SCinterface: https://github.com/Electroinvest-me/irms-macos/blob/main/docs/SCINTERFACE.md
+
+1. Instalirajte službeni SCinterface middleware za macOS sa MUP stranice:
+   https://www.gov.me/clanak/preuzmite-software-i-uputstva
+2. Priključite čitač i ubacite aktiviranu elektronsku ličnu kartu.
+   CAN sa kartice unosi se u službeni CAN dijalog; to nije PIN.
+3. Pokrenite IRMS Mac.app. U gornjoj traci se pojavljuje IRMS.
+4. U Status i sertifikati… provjerite potpisni sertifikat. Za ličnu kartu
+   koristite sertifikat koji u nazivu ima POTPIS.
+5. Na https://irms.tax.gov.me dozvolite Local Network Access / Apps on device,
+   ako pretraživač zatraži tu dozvolu.
+6. Prije svakog stvarnog potpisa pregledajte dokument i potvrdite ga.
+   PIN unosite isključivo u sistemski prozor.
+7. Za PDF prilog koristite IRMS → Potpiši PDF fajl… i sačuvajte novi potpisani
+   fajl. Original ostaje sačuvan. Novi fajl priložite zahtjevu na portalu.
+8. Pri podnošenju portal može tražiti dodatni XML potpis. Status i uspješan
+   završetak provjerite na samom portalu.
+9. Za gašenje servisa izaberite IRMS → Zaustavi IRMS Mac. Prije pokretanja
+   nove verzije prvo zaustavite staru kopiju.
+
+Privatni ključ se ne izvozi. Aplikacija ne čuva PIN, CAN, dokumente ili
+sadržaj zahtjeva u dnevnik i nema analitiku. SCinterface i macOS upravljaju
+svojim pristupnim dijalozima i keševima. Lokalni servis sluša samo loopback
+IPv4/IPv6, port 8984, uz provjeru IRMS origin-a i Host-a. Prije potpisa su
+obavezni provjera lanca i pozitivan status opoziva sertifikata.
+
+Community preview za Apple Silicon, cilj macOS 14+. Paket je ad-hoc potpisan
+i nema Apple Developer ID notarizaciju. Uspješan rad MUP karticom potvrđen
+je na Apple Silicon Mac-u; drugi sistemi i sertifikati zahtijevaju probu.
+Vremenski žig, višestruki XML potpisi i Intel paket nijesu dostupni.
+
+Ovo nije službena aplikacija Poreske uprave ili MUP-a. API kompatibilnost
+1.0.0.10 odvojena je od verzije aplikacije 0.1.0. SCinterface se preuzima
+od MUP-a i nije uključen u naš paket. Kod: MIT. Ostale licence: third-party.

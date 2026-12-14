@@ -1,0 +1,26 @@
+name: Greška / Bug report
+description: Prijavi problem bez ličnih podataka i pristupnih brojeva.
+body:
+  - type: markdown
+    attributes:
+      value: "Ne dodaj PIN, PUK, CAN, sertifikate, ličnu kartu, stvarne dokumente ili HAR."
+  - type: textarea
+    id: behavior
+    attributes:
+      label: Problem i očekivani rezultat
+      description: Navedi korake i tekst greške bez ličnih podataka.
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: macOS, procesor, browser, IRMS Mac i SCinterface verzije
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Privatnost
+      options:
+        - label: Prijava ne sadrži lične podatke, pristupne brojeve ili stvarne dokumente.
+          required: true
